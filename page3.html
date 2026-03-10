@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>Ең басты сұрақ</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+(function(){
+emailjs.init("tDMfzyFy2W2RtP-mh");
+})();
+</script>
+
+</head>
+
+<body class="page page-3">
+
+<div class="background-heart"></div>
+
+<header class="header">
+  <div class="logo">
+    <span class="logo-cat">🐱</span>
+    <span class="logo-text">Саған арнау</span>
+  </div>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-link">Басы</a>
+    <a href="page2.html" class="nav-link">Келесі</a>
+    <a href="page3.html" class="nav-link active">Ең бастысы</a>
+  </nav>
+</header>
+
+<main class="main">
+
+<section class="card card-question">
+
+<div class="card-cat-wrapper">
+<img
+id="mainCat"
+class="card-cat"
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnIped5RY-co-iUS85J_cJdosrL8ca8QQiDQ&s"
+alt="Котик жауапқа қарай өзгереді">
+</div>
+
+<div class="question-texts">
+
+<p class="text numbered">
+<span class="num">1.</span>
+Рамазан айында қосылған жұп ажырамайды дейді
+<span class="emoji">😊</span>
+</p>
+
+<p class="text numbered main-question">
+<span class="num">2.</span>
+Менің қызым боласың ба?
+</p>
+
+</div>
+
+<div class="buttons-row question-buttons">
+<button id="yesBtn" class="btn primary-btn">Иә</button>
+<button id="noBtn" class="btn ghost-btn">Жоқ</button>
+</div>
+
+<p id="answerMessage" class="answer-message"></p>
+
+</section>
+
+</main>
+
+<footer class="footer">
+<span>Жауабың мен үшін өте маңызды ❤️</span>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
